@@ -62,4 +62,4 @@ https://github.com/Zetton19/ZAVE-ANDROID-RELEASES
 
 Application: ZAVE
 Platform: Android
-Version: 1.0.0
+Version: 1.0.0.
